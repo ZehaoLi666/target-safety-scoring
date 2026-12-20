@@ -1,0 +1,15 @@
+symbol	expected	top_organ	top_score	expected_score	rank	sources	faers_drugs
+KCNH2	cardiovascular	cardiovascular	0.785	0.785	1	curated,mouse,expression,faers,literature	DALFAMPRIDINE,SOTALOL,AMIODARONE,DOFETILIDE,AMIFAMPRIDINE
+ERBB2	cardiovascular	cardiovascular	0.63	0.63	1	curated,mouse,expression,faers,literature	TRASTUZUMAB,PERTUZUMAB,LAPATINIB,TRASTUZUMAB DERUXTECAN,TRASTUZUMAB EMTANSINE
+KDR	cardiovascular	cardiovascular	0.704	0.704	1	curated,mouse,expression,faers,literature	CABOZANTINIB,SUNITINIB,SUNITINIB MALATE,LENVATINIB,NINTEDANIB
+SCN5A	cardiovascular	cardiovascular	0.724	0.724	1	curated,mouse,expression,faers,literature	LAMOTRIGINE,TOPIRAMATE,LIDOCAINE,CARBAMAZEPINE,PHENYTOIN
+JAK2	haematologic	haematologic	0.51	0.51	1	curated,mouse,expression,faers,literature	TOFACITINIB,UPADACITINIB,RUXOLITINIB,BARICITINIB,PACRITINIB
+FLT3	haematologic	haematologic	0.718	0.718	1	curated,mouse,expression,faers,literature	SUNITINIB,SUNITINIB MALATE,SORAFENIB,GILTERITINIB,PACRITINIB
+ABCB11	hepatic	hepatic	0.495	0.495	1	curated,mouse,expression,literature	
+SLC12A1	renal	renal	0.739	0.739	1	mouse,expression,faers,literature	FUROSEMIDE,TORSEMIDE,BUMETANIDE,ETHACRYNIC ACID,ETHACRYNATE
+SLC12A3	renal	renal	0.707	0.707	1	mouse,expression,faers,literature	HYDROCHLOROTHIAZIDE,INDAPAMIDE,CHLORTHALIDONE,METOLAZONE,CHLOROTHIAZIDE
+DRD2	nervous	nervous	0.847	0.847	1	curated,mouse,expression,faers,literature	QUETIAPINE,RISPERIDONE,ARIPIPRAZOLE,CLOZAPINE,OLANZAPINE
+GABRA1	nervous	nervous	0.836	0.836	1	curated,mouse,expression,faers,literature	ALPRAZOLAM,LORAZEPAM,ZOLPIDEM,DIAZEPAM,CLONAZEPAM
+CNR1	nervous	nervous	0.808	0.808	1	curated,mouse,expression,faers,literature	CANNABIDIOL,DRONABINOL
+OPRM1	respiratory	nervous	0.663	0.399	2	curated,mouse,expression,faers,literature	OXYCODONE,MORPHINE,BUPRENORPHINE,FENTANYL,HYDROCODONE
+PTGS1	gastrointestinal	gastrointestinal	0.622	0.622	1	curated,mouse,expression,faers,literature	ACETAMINOPHEN,ASPIRIN,IBUPROFEN,DICLOFENAC,NAPROXEN

@@ -1,0 +1,15 @@
+symbol,expected_organ,rationale
+KCNH2,cardiovascular,hERG block prolongs the QT interval and causes torsades de pointes
+ERBB2,cardiovascular,trastuzumab-associated left-ventricular dysfunction and heart failure
+KDR,cardiovascular,VEGFR2 inhibition causes hypertension (class effect of anti-angiogenic TKIs)
+SCN5A,cardiovascular,Nav1.5 block by class I antiarrhythmics is proarrhythmic (CAST trial)
+JAK2,haematologic,ruxolitinib/fedratinib cause dose-limiting anaemia and thrombocytopenia
+FLT3,haematologic,FLT3 inhibitors cause myelosuppression
+ABCB11,hepatic,BSEP inhibition causes cholestatic drug-induced liver injury
+SLC12A1,renal,loop diuretics cause electrolyte loss and dehydration-related kidney injury
+SLC12A3,renal,thiazides cause hyponatraemia and hypokalaemia
+DRD2,nervous,D2 antagonism causes extrapyramidal symptoms and hyperprolactinaemia
+GABRA1,nervous,GABA-A positive modulators cause sedation and dependence
+CNR1,nervous,rimonabant was withdrawn for depression and suicidality
+OPRM1,respiratory,mu-opioid agonism causes respiratory depression
+PTGS1,gastrointestinal,COX-1 inhibition causes gastric ulceration and GI bleeding
